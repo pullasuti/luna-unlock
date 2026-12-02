@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: CC0-1.0
 """luna-unlock.py — hardened factory_mode unlock/relock for the Smart Clock.
 
 Same proven flow as luna-unlock.py (park -> setenv factory_mode N ->

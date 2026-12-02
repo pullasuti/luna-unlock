@@ -54,6 +54,19 @@ It catches the burn window by itself and reports each phase.
 - Unlocking/relocking never flashes anything; the only persistent change
   is the U-Boot environment variable.
 
+## Credits
+
+- [pyamlboot](https://github.com/superna9999/pyamlboot) by Neil Armstrong
+  (superna9999) and contributors (Apache-2.0): the Amlogic USB burn-mode
+  protocol library this tool is built on, and the protocol reverse
+  engineering behind it. It is a dependency you install, not bundled here.
+
+## License
+
+No rights reserved: dedicated to the public domain under
+[CC0 1.0](LICENSE) (where that isn't possible, CC0's fallback license grants
+everything). Use, change and share it however you like, no credit needed.
+
 ## Disclaimer
 
 For your own device only. Unlocks vendor restrictions and voids any
